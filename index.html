@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{ 
+    background-color: rgb(121, 7, 112);
+    
+}
+  .search-bar {
+padding:0.5rem 1rem ;
+border: none;
+border-radius: 20px;
+width: 200px;
+max-width: 80%;
+background-color: rgb(243, 245, 248);
+outline: none;
+font-size: 16px;
+  }
+.card-container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card { 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 300px;
+  text-align: center;
+  font-family: arial;
+  background: white;
+  padding-bottom: 10px;
+}
+
+.price {
+  color: rgb(241, 12, 12);
+  font-size: 22px;
+}
+
+.card button {
+  border: none;
+  padding: 12px;
+  color: rgb(146, 129, 129);
+  background-color: #1a1919;
+  cursor: pointer;
+  width: 100%;
+  font-size: 12px;
+}
+
+.card button:hover {
+  opacity: 0.7;
+}
+</style>
+</head>
+<body> 
+
+<h2 style="text-align:center">Jessy Mariah Product Catalog Page</h2>
+<div style=" text-align: center;margin-bottom: 20px;">
+  <input type="text" class="search-bar"
+  placeholder="search-product">
+  </div>
+
+
+<div class="card-container">
+
+<div class="card">
+  <img src="jeans.jpg" alt="Denim Jeans" style="width:100%">
+  <h1>Tailored Jeans</h1>
+  <p class="price">$299</p>
+  
+  <p><button>Add to Cart</button></p>
+</div>
+
+<div class="card">
+  <img src="headphone.jpg" alt="headphone" style="width:100%">
+  <h1>headphone</h1>
+  <p class="price">$299</p>
+  
+  <p><button>Add to Cart</button></p>
+</div>
+
+<div class="card">
+  <img src="powerbank.jpg" alt="powerbank" style="width:90%">
+  <h1>powerbank</h1>
+  <p class="price">$299</p>
+  
+  <p><button>Add to Cart</button></p>
+</div>
+
+</div>
+
+</body>
+</html>
